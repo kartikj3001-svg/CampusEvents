@@ -73,10 +73,11 @@ npm run build
 
 1. Push the repo to GitHub.
 2. Go to [vercel.com](https://vercel.com) → **New Project** → import your repo.
-3. Set **Root Directory** to `frontend`.
-4. Vercel auto-detects Vite. No build command changes needed.
+3. Leave **Root Directory** as the repo root. `vercel.json` already builds `frontend` and publishes `frontend/dist`.
+   - If you instead set Root Directory to `frontend`, that also works — do not keep the root `vercel.json` install/build paths in that case.
+4. Framework should be Vite. Output directory is `frontend/dist` (repo-root import) or `dist` (`frontend` as root).
 5. Add environment variable: `VITE_API_BASE_URL` = your Render backend URL (Phase 2).
-6. Deploy.
+6. Deploy. Client-side routes are rewritten to `index.html`.
 
 ---
 
