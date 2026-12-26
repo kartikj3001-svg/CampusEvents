@@ -9,12 +9,12 @@ import { clsx } from 'clsx';
 import { QRCodeSVG } from 'qrcode.react';
 import { useAuth } from '../context/AuthContext';
 import { useEvents } from '../context/EventContext';
-import { sampleRegistrations, sampleUsers } from '../data/users';
+import { sampleRegistrations } from '../data/users';
 import { Badge } from '../components/ui/Badge';
 import { Button } from '../components/ui/Button';
 import { Modal } from '../components/ui/Modal';
 import { Input } from '../components/ui/Input';
-import { Event, EventCategory, Registration } from '../types';
+import { Event, EventCategory } from '../types';
 
 type Tab = 'overview' | 'events' | 'registrations' | 'analytics';
 

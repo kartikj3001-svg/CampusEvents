@@ -1,3 +1,4 @@
+import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { sampleEvents, categories } from '../data/events';
@@ -180,7 +181,8 @@ export function Home() {
                   alt={heroEvent.title}
                   className="w-full h-full object-cover object-center"
                   loading="eager"
-                  fetchPriority="high"
+                  // fetchPriority is a valid HTML attribute but @types/react may not include it yet
+                  {...({ fetchpriority: 'high' } as React.ImgHTMLAttributes<HTMLImageElement>)}
                 />
                 {/* Gradient scrim — fades into charcoal background */}
                 <div className="absolute inset-0 bg-gradient-to-t

@@ -1,6 +1,7 @@
 import { useState, FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Eye, EyeOff } from 'lucide-react';
+import { clsx } from 'clsx';
 import { useAuth } from '../context/AuthContext';
 import { Button } from '../components/ui/Button';
 import { Input } from '../components/ui/Input';
@@ -169,8 +170,4 @@ export function Signup() {
       </div>
     </main>
   );
-}
-
-function clsx(...args: (string | boolean | undefined)[]) {
-  return args.filter(Boolean).join(' ');
 }
